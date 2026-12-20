@@ -60,7 +60,9 @@ Keep the copyright / credit when you modify or redistribute.
 
 ## Support
 
-Tips are optional (Ko-fi). They help us keep shipping and maintaining free tools.
+We'd be happy if EggWobble is useful to you.
+
+If you like it, a coffee on Ko-fi would mean a lot to us. Your support will go toward tool development.
 
 [![Support on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/unagitech)
 
